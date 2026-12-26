@@ -12,13 +12,13 @@ Most agents run a task list. leopardcode morphs a graph that is still running.
 [![Sponsor Smoke](https://github.com/includecctype/leopardcode-open-agent-hackathon-2026/actions/workflows/sponsor-smoke.yml/badge.svg)](https://github.com/includecctype/leopardcode-open-agent-hackathon-2026/actions/workflows/sponsor-smoke.yml)
 [![H-MEM Conformance](https://github.com/includecctype/leopardcode-open-agent-hackathon-2026/actions/workflows/meterless-conformance.yml/badge.svg)](https://github.com/includecctype/leopardcode-open-agent-hackathon-2026/actions/workflows/meterless-conformance.yml)
 · **Sponsor stack:** [NVIDIA Nemotron](#sponsor-technology) (models 2–4) · [Meterless](#sponsor-technology) H-MEM · [Zetaris](#sponsor-technology) FILESTORE
-· [Website](https://includecctype.github.io/leopardcode-open-agent-hackathon-2026/)
-· [Live web demo](https://includecctype.github.io/leopardcode-open-agent-hackathon-2026/demo/)
+· [Website](https://tiny-showcase-soo.github.io/leopardcode-open-agent-hackathon-2026/)
+· [Live web demo](https://tiny-showcase-soo.github.io/leopardcode-open-agent-hackathon-2026/demo/)
 · [Documentation](docs/README.md)
 
 ![leopardcode — real-time task morphing for coding agents](docs/media/banner.svg)
 
-> **Try it in 30 seconds.** Open the [live web demo](https://includecctype.github.io/leopardcode-open-agent-hackathon-2026/demo/),
+> **Try it in 30 seconds.** Open the [live web demo](https://tiny-showcase-soo.github.io/leopardcode-open-agent-hackathon-2026/demo/),
 > pick **model 2 (Nemotron)** and paste your own `nvapi-...` NVIDIA API key when
 > prompted, then type **`/sample`**. Each scenario seeds a task graph, then sends
 > five follow-up prompts that **morph the plan live** — work already running is
@@ -146,7 +146,7 @@ locally with `python -m sponsor.smoke zetaris`.
 ## Try it
 
 **Web workspace (live demo):**
-<https://includecctype.github.io/leopardcode-open-agent-hackathon-2026/demo/> — the same Ink
+<https://tiny-showcase-soo.github.io/leopardcode-open-agent-hackathon-2026/demo/> — the same Ink
 terminal plus an OCI-backed file explorer and viewer. Type **`/sample`** to run one of
 ten scripted scenarios that build a task graph and morph it live.
 
